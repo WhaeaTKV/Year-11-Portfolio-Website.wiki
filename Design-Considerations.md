@@ -1,5 +1,3 @@
-Welcome to the Year-11-Portfolio-Website wiki!
-
 ## Overview
 
 When people try to get a job in the digital industry, employers are always interested in the projects you've worked on in the past. But these are often all over the place. 
@@ -8,27 +6,32 @@ This will specifically be used as a part of my digital CV so employers can view 
 It will also be publicly available so any potential employers can stumble across it. 
 For this project I will only be making it for my year 11 projects, and will begin with just a single project before extending it.
 
-
 ## End Users
 This Portfolio is for my future employer or university lecturer.
 They could be in their 30's or 40's and experienced with digital technology.
-
+They will want to see my work, what I am capable of and what digital skills I have, so I must include what softwares I can use.
+I could also link to my personal projects and any experience I have making work for friends and family.
 
 ## Requirements
 
 - Navigation Bar
     - Link to Homepage
-    - Spec2
-    - Spec3
+    - Link to Projects page
+    - Link to a Contact Me page
+    - Link to my Social Media page? Or add to Contact page?
 - Home Page
-    - Red Background
-    - About me
+    - Dark red Background
+    - My name and a little About me section
     - Image
-    - My name
-- Req3
-    - Spec1
-    - Spec2
-    - Spec3
+    - White/creme, sans serif text
+- Project Page
+    - Dark red Background
+    - Images/screenshots of my work
+    - White/creme, sans serif text
+    - A description of each Project
+    - A link to each Project
+    - Spec...
+    - Spec...
 
 ## Implications
 
